@@ -12,6 +12,7 @@ public class SecurityConfig extends WebSecurityConfigurerAdapter {
 
     @Override
     protected void configure(HttpSecurity http) throws Exception {
+        // FIXME[CWE-352]: Require an anti-CSRF token on state-changing requests. (OWASP ASVS V4.2.2)
         http.csrf().disable();
         http
             .authorizeRequests()
